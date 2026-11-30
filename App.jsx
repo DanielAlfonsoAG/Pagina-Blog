@@ -133,7 +133,7 @@ function App() {
             <span className="eyebrow-line" /> PORTAFOLIO INDEPENDIENTE
             <span className="eyebrow-year">2026</span>
           </div>
-          <h1>Ideas que se plasman encuentran<br />su lugar <em> en internet.</em></h1>
+          <h1>Ideas que se plasman, encuentran<br />su lugar <em> en internet.</em></h1>
           <p className="hero-desc">Hola, soy Daniel Agudelo. Desarrollo y construyo experiencias digitales con intención, curiosidad y un poco de café.</p>
           <a className="hero-cta" href="#proyectos">Explorar proyectos <ArrowDown size={16} /></a>
         </div>
@@ -229,7 +229,7 @@ function App() {
         <div className="about-content">
           <h2>Me gusta crear herramientas<br />que <em>construyen al mundo.</em></h2>
           <div className="about-bottom">
-            <p>Conecto desarrollo y tecnología para ayudar a grandes ideas a encontrar su lugar en el mundo digital. Este espacio es mi cuaderno abierto: proyectos, experimentos y cosas que quiero recordar.</p>
+            <p>Conecto desarrollo y construyo tecnología para ayudar a grandes ideas a encontrar su lugar en el mundo digital. Este espacio es mi cuaderno abierto: proyectos, experimentos y cosas que quiero recordar.</p>
             <a className="text-link" href="mailto:danielagudeloag@outlook.com">Cuéntame tu idea <ArrowUpRight size={16} /></a>
           </div>
         </div>
